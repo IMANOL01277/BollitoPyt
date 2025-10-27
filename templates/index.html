@@ -1,0 +1,33 @@
+{% extends "menu.html" %}
+{% block content %}
+    <div class="container mt-4">
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Codigo</th>
+            <th>Nombre</th>
+            <th>Descripcion</th>
+            <th>Precio</th>
+            <th>Stock</th>
+            <th>Fecha de Registro</th>
+
+        </tr>
+    </thead>
+    <tbody>
+        {% for aprendiz in aprendices %}
+        <tr>
+            <td>{{ aprendiz['id_producto'] }}</td>
+            <td>{{ aprendiz['nombre'] }}</td>
+            <td>{{ aprendiz['descripcion'] }}</td>
+            <td>{{ aprendiz['precio'] }}</td>
+            <td>{{ aprendiz['stock'] }}</td>
+            <td>{{ aprendiz['fecha_registro'] }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+       
+
+    </div>
+
+{% endblock %}

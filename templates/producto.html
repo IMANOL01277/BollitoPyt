@@ -1,0 +1,41 @@
+{% extends "menu.html" %}
+{% block content %}
+
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+      <div class="alert alert-info mt-2">{{ message }}</div>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+<form action="{{ url_for('producto') }}" method="POST">
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">nombre</label>
+  <input type="text" class="form-control" id="nombre" name="nombre" placeholder="nombre del producto" required>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">id_categoria</label>
+  <input type="number" class="form-control" id="id_categoria" name="id_categoria" placeholder="numero de categoria">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">descripcion</label>
+  <input type="text" class="form-control" id="descripcion" name="descripcion" placeholder="descripcion del producto" required>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">precio</label>
+  <input type="number" class="form-control" id="precio" name="precio" placeholder="precio del producto" required>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">stock</label>
+  <input type="number" class="form-control" id="stock" name="stock" placeholder="stock del producto" required>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">id_proveedor</label>
+  <input type="number" class="form-control" id="id_proveedor" name="id_proveedor" placeholder="id del proveedor">
+</div>
+<button type="submit" class="btn btn-success">Guardar</button>
+
+</form>
+
+{% endblock %}

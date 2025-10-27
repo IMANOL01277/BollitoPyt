@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+    body {
+      background-color: #f4e8d1;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .navbar {
+      background-color: #a0522d !important;
+    }
+
+    .card-panel {
+      background-color: #f4e8d1;
+      border-radius: 10px;
+      padding: 30px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .icon-card {
+      display: inline-block;
+      width: 150px;
+      height: 150px;
+      background-color: #ffffff;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      margin: 0 15px;
+      transition: transform 0.3s, border-color 0.3s;
+      text-decoration: none;
+      color: black;
+    }
+
+    .icon-card:hover {
+      transform: scale(1.05);
+      border-color: #4a90e2;
+    }
+
+    .icon-card img {
+      width: 70px;
+      margin-top: 25px;
+    }
+
+    .icon-card p {
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    .logo-bg {
+      position: absolute;
+      opacity: 0.08;
+      width: 300px;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{{ url_for ('index') }}">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for ('movimientos') }}">movimiento</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{{ url_for ('producto')}}">Añadir producto</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+{% block content %}
+
+{% endblock %}
+
+</body>
+</html>
